@@ -6,6 +6,8 @@
 
 # Участники
 
-> <a href="https://github.com/shotus256">Иванова Мария</a></br>
-> <a href="https://github.com/tanklok">Лоханова Татьяна</a></br>
-> <a href="https://github.com/fdorii">Липатникова Надежда</a></br>
+> <b><code><a href="https://github.com/shotus256">Иванова Мария</a></br></code>
+>
+> <b><code><a href="https://github.com/tanklok">Лоханова Татьяна</a></br></code>
+>
+> <b><code><a href="https://github.com/fdorii">Липатникова Надежда</a></br></code>
