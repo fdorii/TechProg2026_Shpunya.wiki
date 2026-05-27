@@ -33,6 +33,7 @@
 
 # Документация
 ## Тест Case + Дефект
+Иванова М: [ссылка на таблицу](https://docs.google.com/spreadsheets/d/1YMIA0O4KYrEJHm9dnQDgopoCEyWrEE-z1tHpUe1hpvY/edit?usp=sharing)
 
 ## Диаграмма классов сервер
 Взаимодействие сервера с бд
