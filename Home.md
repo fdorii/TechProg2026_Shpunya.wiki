@@ -32,6 +32,8 @@
  - к 14.05.2026 - UnitTest - <code>Выполнено</code> - ВСЕ
 
 # Документация
+## Тест Case + Дефект
+
 ## Диаграмма классов сервер
 Взаимодействие сервера с бд
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/c58259fd-ba43-4782-af62-3015639f9722" />
