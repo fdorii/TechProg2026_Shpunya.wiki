@@ -37,6 +37,8 @@
 
 Лоханова Т.М: [ссылка на таблицу](https://docs.google.com/spreadsheets/d/1D4rr4o-wLsog8J-mhc1WQqiaZTWqaQx5zLmTkT_fRok/edit?usp=sharing)
 
+Липатникова Н.М. [ссылка на таблицу](https://docs.google.com/spreadsheets/d/1IOmQp1XpdsmNG74_p3TzqaDqjLGJNWfobTaTpzOjODk/edit?usp=sharing)
+
 ## Диаграмма классов сервер
 Взаимодействие сервера с бд
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/c58259fd-ba43-4782-af62-3015639f9722" />
